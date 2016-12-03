@@ -1,1 +1,1 @@
-Welcome to the BeautifulDiscord wiki!
+https://github.com/leovoel/BeautifulDiscord/wiki/Showcase
